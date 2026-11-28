@@ -30,6 +30,8 @@ Use this procedure to completely restore the Q2 to factory state by reflashing t
 
 The Q2 mainboard is located on the **upper left side** of the printer, behind a removable cover panel. The USB-C SOC port (position #3 in the motherboard schematic) is accessible after removing this panel.
 
+You need 2.0mm allen key wrench to remove them.
+
 > [!NOTE]
 > The photo in the official Qidi reflash documentation appears to show a different printer model.
 >
@@ -75,8 +77,16 @@ If the connection is successful, RKDevTool will show:
 ```
 ADB device detected
 ```
-
 <img src="images/rkdev-tool-02.png" width="400">
+
+> [!NOTE]
+> If `RKDevTool` shows `No Devices found`, then bootloader failed. You need to enter `MASKROM` mode:
+> - Turn off Q2, keep USB connected
+> - Shorten MASKROM pins inside connector with metal (you can use allen key wrench)
+> - While keeping pins short, power on printer
+> - RKDevTool will show up `Found one MASKROM Device`. 
+> - You can stop holding pins short.
+> - Continue
 
 ### 5. Switch to Loader Mode
 
@@ -98,9 +108,14 @@ Click **Upgrade**. Wait for the progress bar to reach 100%. The tool will confir
 
 The printer will boot into the stock firmware at version **1.0.0** with the **Chinese language UI**. This is expected.
 
+>![IMPORTANT]
+> After first boot, do not use printer. Perform **normal** firmware upgrade first.
+> After first boot, you may expirience problems with some errors about MCU. This is normal, and will recover after first **normal** firmware update.
+
 1. Set the language to English (or your preferred language) via the display settings
-2. Connect to your WiFi network
-3. Perform an **Online Update** via the display to upgrade to the latest firmware version
+2. Connect to your WiFi or Ehternet network
+3. Perform an **Online Update** or [**Offline Update**](../offline-update/) via the display to upgrade to the latest firmware version
+  - If no online update available, perfrorm [**Offline Update**](../offline-update/) update to version `1.1.1`, then to `01.01.02.01`, and then to latest available.
 
 > [!IMPORTANT]
 > After reflashing, all Klipper configuration files are wiped. Restore your printer configuration from your backup before printing.
