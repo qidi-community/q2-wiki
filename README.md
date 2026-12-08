@@ -55,3 +55,5 @@ Q2 power consumption and power supply replacement
 ## Hardware tweaks
 
 ### [Power consumption, PSU issues and PSU swap](./content/power_consumption_and_PSUs/README.md)
+
+### [Mainboard port map](./content/mainboard-ports/README.md)
