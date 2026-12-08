@@ -24,6 +24,8 @@ This is a summary collection of various config tweaks, print profiles, and links
 
 ### [Fixing lead screw rotation resistance](./content/lead-screw-resistance-fix/README.md)
 
+### [QIDI Box filament jams after spool runout](./content/qidi-box-filament-jam/README.md)
+
 ---
 
 ## Software Installation
