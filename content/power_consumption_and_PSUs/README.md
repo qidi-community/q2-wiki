@@ -51,4 +51,6 @@ Steps from Qidi support:
 
    ![Measuring 24V at the PSU](./images/psu-24v-multimeter.png)
 
-4. Check the mainboard fan and PSU fan run during printing, and try reseating the mainboard connectors (see the [mainboard port map](../mainboard-ports/README.md)).
+4. Check the mainboard fan and PSU fan run during printing, and try reseating the mainboard connectors (see Qidi's [Q2 Motherboard Schematic](https://wiki.qidi3d.com/en/Q2/Q2-Motherboard-Schematic)). For comparison, here's Qidi support's photo of a powered-on mainboard:
+
+   ![Mainboard powered on](./images/mainboard-powered-on.png)
