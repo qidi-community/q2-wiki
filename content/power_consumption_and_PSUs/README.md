@@ -37,3 +37,20 @@ Mean Well's LRS series don't have active power factor correction (PFC) though. A
 The Mean Well [RSP-320-24](https://www.meanwell.com/Upload/PDF/RSP-320/RSP-320-spec.pdf) PSU has active PFC and the same dimension as the original PSU, but unfortunately doesn't work because the printer operates at ~350W, and the 30W rating difference with the LRS-350 is enough to power cycle the RSP-320 when the heaters are started at the same time (note: interestingly the PSU works when manually delaying the nozzle and bed heaters by a couple of seconds but it power cycles at the beginning of a 3D print).
 
 Also note that the LRS series do not have a terminal protection cover, unlike the OEM PSU. Printing a cover (or finding an appropriate piece of plastic) - or at worst, taping the terminals with electrical tape - is recommended.
+
+## Troubleshooting PSU
+
+Steps from Qidi support:
+
+1. Check the input voltage selector is set correctly for your region.
+2. With the printer on, check the PSU's green LED is lit and the PSU fan spins. ([video](./psu-green-light-check.mp4))
+
+   ![PSU green LED](./images/psu-green-led.png)
+
+3. With a multimeter, check the PSU output (V+ to COM) reads 24V DC. ([video](./psu-24v-multimeter.mp4))
+
+   ![Measuring 24V at the PSU](./images/psu-24v-multimeter.png)
+
+4. Check the mainboard fan and PSU fan run during printing, and try reseating the mainboard connectors (see Qidi's [Q2 Motherboard Schematic](https://wiki.qidi3d.com/en/Q2/Q2-Motherboard-Schematic)). For comparison, here's Qidi support's photo of a powered-on mainboard:
+
+   ![Mainboard powered on](./images/mainboard-powered-on.png)
