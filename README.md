@@ -10,6 +10,9 @@ This is a summary collection of various config tweaks, print profiles, and links
 
 ### [Qidi Q2 Tuning, Tweaks and Mods](https://github.com/bluedrool/Qidi-Q2-tuning-tweaks-and-mods)
 
+### [QIDI Q2 Klipper Config & Macros](https://github.com/pavver/qidi-q2-klipper-config)
+Single-file override on top of the untouched stock config (firmware 01.01.03.04): no filament cut/purge without a Box, faster bed leveling, pause at layer, lubrication reminder, M204 fix, `slot16` filament loading fix.
+
 ---
 
 ## Issues and Possible Fixes
