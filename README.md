@@ -44,6 +44,8 @@ Q2 power consumption and power supply replacement
 
 ### [Flashing Stock Firmware](content/stock-firmware-flash/README.md)
 
+### [Mainline Armbian & Klipper](https://github.com/dkuku/qidi-q2-armbian)
+
 ---
 
 ## Printer Configuration Tweaks
